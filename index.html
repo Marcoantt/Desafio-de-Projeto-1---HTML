@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 1 - Primeiros Passos com HTML</title>
+    <style>
+        :root {
+            --background_color: #ffffff;
+            --text_color: #333333;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --background_color: #1a1a1a;
+                --text_color: #f0f0f0;
+            }
+        }
+        body {
+            background-color: var(--background_color);
+            color: var(--text_color);
+            font-family: 'Lucida Sans Unicode', 'Trebuchet MS', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+        }
+        main {
+            margin-left: 10%;
+            margin-right: 15%;
+        }
+        main section {
+            padding-bottom: 15px;
+            text-align: justify;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text_color);
+            padding: 8px;
+            border-radius: 0px 0px 15px 15px;
+        }
+        nav ul li a:hover {
+            color: #f5f5f5;
+            background-color: black;
+        }
+        main section a {
+            color: var(--text_color);
+            text-decoration: none;
+        }
+        main section figure img {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            margin-left: 2%;
+            float: right;
+            width: 50%;
+        }
+        blockquote {
+            padding: 15px;
+            border-left: solid royalblue;
+            margin-right: 20%;
+        }
+        ol li {
+            margin-bottom: 1.5%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Primeiros Passos com <u>HTML</u></h1>
+        <h3>Um resumo de tudo que foi aprendido até o momento</h2>
+        <hr/>
+        <nav id="header_nav">
+            <ul>
+                <li><a href="#history">História da Computação</a></li>
+                <li><a href="#clients">Clientes</a></li>
+                <li><a href="#servers">Servidores</a></li>
+                <li><a href="#structure">Estrutura do HTML</a></li>
+                <li><a href="#acessibility">Acessibilidade</a></li>
+                <li><a href="#lists_tables">Listas e Tabelas</a></li>
+                <li><a href="#css">Um pouco sobre CSS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <br>
+
+    <main>
+        
+        <section>
+            <h2>Introdução</h2>
+            <p>A construção da web moderna não surgiu de forma repentina, mas sim como resultado de décadas de evolução tecnológica. Para compreender como HTML e CSS funcionam hoje, é essencial entender o contexto histórico da computação e da própria internet, além dos princípios que sustentam a comunicação entre sistemas.</p>
+        </section>
+        
+        <section id="history">
+            <h2>História da Computação</h2>
+            <p>A computação teve início com máquinas projetadas para cálculos complexos, evoluindo ao longo do século XX com o surgimento dos primeiros computadores eletrônicos. Inicialmente, essas máquinas eram restritas a governos e grandes instituições devido ao seu alto custo e complexidade.</p>
+            <p>Com o avanço da tecnologia, surgiram os computadores pessoais, permitindo que mais pessoas tivessem acesso à computação. No entanto, um dos marcos mais importantes foi o surgimento da internet.</p>
+            <p>A internet começou como um projeto militar nos Estados Unidos, conhecido como <strong>ARPANET</strong>, na década de 1960. Seu objetivo era permitir a comunicação entre diferentes centros de pesquisa, mesmo em cenários de instabilidade, como conflitos. Posteriormente, ela passou a ser utilizada por universidades e cientistas para o envio e compartilhamento de documentos acadêmicos.</p>
+            <p>Somente anos depois a internet começou a se popularizar. Com a criação da <i>World Wide Web</i> por <b>Tim Berners-Lee</b>, no final da década de 1980, surgiu uma forma mais acessível de navegar e compartilhar informações. Foi nesse contexto que o HTML foi desenvolvido, permitindo a criação de páginas interligadas por meio de links, o que transformou a internet em um ambiente mais visual, interativo e acessível ao público geral.</p>
+            <blockquote>
+                <h5><u>Tim Berners-Lee</u> é um cientista da computação e físico britânico, mundialmente conhecido como o criador da World Wide Web (WWW) em 1989. Ele também inventou tecnologias fundamentais que permitem navegar na internet hoje, como o protocolo HTTP, a linguagem HTML e o sistema de endereçamento URL.</h5>
+                <h4>Suas principais realizações incluem:</h4>
+                <ol>
+                    <li><h5><mark style="background-color: #7a7a7a3f; color: var(--text_color);">Criação da Web:</mark> Desenvolveu o primeiro servidor web, o primeiro navegador e a primeira página web enquanto trabalhava no laboratório do CERN. O objetivo original era facilitar o compartilhamento de informações entre cientistas ao redor do mundo.</h5></li>
+                    <li><h5><mark style="background-color: #7a7a7a3f; color: var(--text_color);">Fundação do W3C:</mark> Em 1994, criou o World Wide Web Consortium (W3C), o órgão internacional de padronização que orienta o desenvolvimento e a manutenção contínua da web.</h5></li>
+                    <li><h5><mark style="background-color: #7a7a7a3f; color: var(--text_color);">Abertura e Controle de Dados:</mark> Ele optou por não patentear sua invenção, permitindo que ela fosse de uso livre para a humanidade. Atualmente, ele também lidera o projeto Solid, uma plataforma de código aberto que visa dar aos usuários o controle total sobre os próprios dados na internet.</h5></li>
+                </ol>
+            </blockquote>
+            <br><br><a href="#header_nav"><sub>VOLTAR AO INÍCIO</sub></a>
+        </section>
+        
+        <section id="clients">
+            <h2>Clientes</h2>
+            <p>No contexto da web, o cliente é o ponto de contato do usuário com a internet. Trata-se do dispositivo ou software responsável por solicitar informações a um servidor.</p>
+            <p>Na prática, o exemplo mais comum de cliente é o navegador. Quando uma pessoa acessa um site, o navegador envia uma requisição pedindo os dados daquela página. Esse processo acontece de forma quase instantânea, mas envolve uma série de protocolos e etapas invisíveis ao usuário.</p>
+            <p>O cliente também é responsável por interpretar os arquivos recebidos, especialmente <strong>HTML e CSS</strong>, e transformá-los em uma interface visual compreensível. Ou seja, ele não apenas recebe informações, mas também “traduz” essas informações para algo utilizável.</p>
+            <br><br><a href="#header_nav"><sub>VOLTAR AO INÍCIO</sub></a>
+        </section>
+        
+        <section id="servers">
+            <h2>Servidores</h2>
+            <p>O servidor, por outro lado, é responsável por armazenar, processar e entregar as informações solicitadas pelos clientes. Ele pode ser entendido como um sistema que fica constantemente disponível, aguardando requisições.</p>
+            <p>Quando um cliente faz uma solicitação, o servidor processa esse pedido e retorna os dados correspondentes. Esses dados podem incluir <b>páginas HTML, arquivos de estilo, imagens e outros recursos.</b></p>
+            <p>Servidores são fundamentais para o funcionamento da internet, pois garantem que informações estejam acessíveis a qualquer momento. Além disso, podem executar lógicas mais complexas, como autenticação de usuários, armazenamento de dados e geração dinâmica de conteúdo.</p>
+            <br><br><a href="#header_nav"><sub>VOLTAR AO INÍCIO</sub></a>
+        </section>
+        
+        <section id="structure">
+            <h2>Estrutura do HTML</h2>
+            <figure style="margin-right: 0px;">
+                <img src="Semantic_HTML.png"/>
+            </figure>
+            <p>O HTML foi criado com o objetivo de estruturar documentos de forma simples, permitindo a organização de textos e a criação de links entre páginas. Inicialmente, seu foco era puramente estrutural, sem grande preocupação com organização semântica.</p>
+            <p>Com o passar do tempo, a linguagem evoluiu significativamente. A introdução de novas tags mais descritivas trouxe uma abordagem mais semântica, ou seja, mais focada no significado do conteúdo, e não apenas em sua aparência.</p>
+            <p>Essa evolução foi essencial por diversos motivos. Primeiro, uma estrutura bem definida facilita a manutenção do código e melhora a compreensão por outros desenvolvedores. Segundo, ela é fundamental para acessibilidade, permitindo que tecnologias assistivas interpretem corretamente o conteúdo.</p>
+            <p>Além disso, uma boa estrutura HTML também impacta diretamente processos automatizados, como o <i>Web Scraping,</i> onde sistemas precisam identificar e extrair informações de páginas. Um código organizado e semântico torna esse processo mais eficiente e confiável.</p>
+            <p>Portanto, o HTML moderno não é apenas uma forma de organizar conteúdo visualmente, mas uma base sólida que sustenta toda a interpretação e funcionamento da página.</p>
+            <br><br><a href="#header_nav"><sub>VOLTAR AO INÍCIO</sub></a>
+        </section>
+        
+        <section id="acessibility">
+            <h2>Acessibilidade</h2>
+            <p>A acessibilidade na web tem como objetivo garantir que qualquer pessoa consiga navegar e consumir conteúdo, independentemente de limitações físicas, sensoriais ou cognitivas.</p>
+            <p>Um dos principais pilares da acessibilidade é a qualidade do código. Um HTML bem estruturado, com uso correto de elementos e atributos, facilita a leitura por tecnologias assistivas, como leitores de tela.</p>
+            <p>Além disso, boas práticas como organização lógica do conteúdo, descrição adequada de elementos e clareza na estrutura ajudam não apenas pessoas com deficiência, mas todos os usuários.</p>
+            <p>Um código limpo também reduz ambiguidades, melhora a performance e contribui para uma experiência mais consistente. A acessibilidade, portanto, não deve ser vista como um recurso adicional, mas como parte essencial do desenvolvimento web.</p>
+            <br><br><a href="#header_nav"><sub>VOLTAR AO INÍCIO</sub></a>
+        </section>
+        
+        <section id="lists_tables">
+            <h2>Listas e Tabelas</h2>
+            <p>Listas e tabelas desempenham um papel importante na organização de informações dentro de uma página.</p>
+            <p>Listas são utilizadas para apresentar conteúdos de forma sequencial ou agrupada, facilitando a leitura e a compreensão. Elas ajudam a destacar pontos importantes e tornam o conteúdo mais escaneável.</p>
+            <p>Tabelas, por sua vez, são ideais para representar dados estruturados, especialmente quando há relação entre diferentes informações. Elas permitem uma visualização clara de comparações, categorias e valores.</p>
+            <p>O uso adequado desses elementos contribui diretamente para a qualidade da estrutura de um site. Quando bem aplicados, tornam a navegação mais intuitiva e melhoram a experiência do usuário.</p>
+            <br><br><a href="#header_nav"><sub>VOLTAR AO INÍCIO</sub></a>
+        </section>
+        
+        <section id="css">
+            <h2>Um pouco sobre CSS</h2>
+            <p>Com a evolução do desenvolvimento web, houve uma separação cada vez mais clara entre estrutura e apresentação. Nesse contexto, o HTML passou a ser responsável pela organização do conteúdo, enquanto o CSS assumiu o papel de estilização.</p>
+            <p>O CSS evoluiu de forma significativa ao longo dos anos, tornando-se uma ferramenta poderosa capaz de transformar completamente a aparência de um site. Ele permite controlar cores, tipografia, espaçamento, posicionamento e até animações.</p>
+            <p>Essa separação é fundamental, pois permite que o conteúdo seja reutilizado e adaptado para diferentes contextos, como dispositivos móveis, sem a necessidade de alterar sua estrutura.</p>
+            <p>Além disso, um bom uso de CSS impacta diretamente na experiência do usuário. Um site bem estilizado não apenas se torna mais atraente, mas também mais fácil de navegar, mais intuitivo e mais agradável de utilizar.</p>
+            <p>Portanto, enquanto o HTML constrói a base, o CSS dá vida à interface, tornando-a funcional e visualmente eficiente.</p>
+            <br><br><a href="#header_nav"><sup>VOLTAR AO INÍCIO</sup></a>
+        </section>
+    </main>
+
+    <footer></footer>
+</body>
+</html>
